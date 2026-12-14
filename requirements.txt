@@ -1,4 +1,6 @@
-streamlit==1.28.0
+streamlit>=1.38.0
 gspread
 pandas
 plotly
+numpy>=2.0.0
+pyarrow>=17.0.0
